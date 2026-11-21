@@ -57,7 +57,7 @@ HTTPS, PHP sürümü ve veritabanı bağlantısı hosting üzerinde doğrulanmal
 
 ## Lisanslar ve kaynaklar
 
-Manrope fontu SIL Open Font License 1.1 ile kullanılır; lisans `assets/fonts/OFL.txt` içinde. Kaynak: https://github.com/google/fonts/tree/main/ofl/manrope . Harici tema veya JavaScript çalışma zamanı bağımlılığı yoktur. Kod için lisans kararı proje sahibi tarafından verilecektir.
+Manrope fontu SIL Open Font License 1.1 ile kullanılır; lisans `assets/fonts/OFL.txt` içinde. Kaynak: https://github.com/google/fonts/tree/main/ofl/manrope . Harici tema veya JavaScript çalışma zamanı bağımlılığı yoktur. Uygulama kaynak kodu MIT Lisansı ile sunulmaktadır (`LICENSE`).
 
 Analiz kriteri kaynakları: https://www.kvkk.gov.tr/Icerik/2033/Aydinlatma-Yukumlulugu- ve https://www.kvkk.gov.tr/Icerik/4132/aydinlatma-yukumlulugunun-yerine-getirilmesinde-uyulacak-usul-ve-esaslar-hakkinda-teblig .
 
