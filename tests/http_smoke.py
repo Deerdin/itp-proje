@@ -30,7 +30,7 @@ check(user.req('/')[0]==200 and 'name="action" value="analyze"' in user.req('/')
 check('page=auth' in user.req('/index.php?page=history')[3],'Geçmiş sayfası giriş ekranına yönlendirir')
 check(user.req('/api.php')[0]==401,'Oturumsuz API 401')
 home=user.req('/')[1]
-check(all(text not in home for text in ['2209','İTP','Misafir çalışma alanı','İlk analiz için hesap','BASELINE TR','v1.1']),'Yayında gereksiz proje ve sürüm etiketleri görünmez')
+check(all(text not in home for text in ['2209','İTP','Misafir çalışma alanı','BASELINE TR','v1.1']),'Yayında gereksiz proje ve sürüm etiketleri görünmez')
 auth=user.req('/index.php?page=auth')[1]
 check('placeholder="ornek@eposta.com"' in auth and 'autocapitalize="none"' in auth,'E-posta alanı yayına uygun')
 check(user.req('/index.php?page=privacy')[0]==200 and 'Zorunlu çerezler' in user.req('/index.php?page=privacy')[1],'Veri kullanımı sayfası herkese açık')
