@@ -1,0 +1,18 @@
+import assert from 'node:assert/strict';
+import {createRequire} from 'node:module';
+import {readFile,writeFile} from 'node:fs/promises';
+import {spawnSync} from 'node:child_process';
+import {resolve} from 'node:path';
+import {renderReportPdf} from '../assets/pdf-renderer.mjs';
+const root=resolve(import.meta.dirname,'..');const require=createRequire(import.meta.url);
+const {jsPDF}=require('../assets/vendor/pdf/jspdf.umd.min.js');const {autoTable}=require('../assets/vendor/pdf/jspdf.plugin.autotable.min.js');
+const php=spawnSync(process.env.PHP_BIN||'php',['-r','require "app/Analyzer.php";$s=(require "app/samples.php")[0];echo json_encode(["id"=>1,"title"=>$s["title"],"sector"=>$s["sector"],"content"=>$s["content"],"created_at"=>date("c"),"analysis"=>Analyzer::run($s["content"]),"reviews"=>[],"version"=>["version_no"=>1],"guest"=>false],JSON_UNESCAPED_UNICODE);'],{cwd:root,encoding:'utf8'});
+assert.equal(php.status,0,php.stderr);const data=JSON.parse(php.stdout);const resources={};
+for(const weight of ['regular','bold'])resources[weight]=(await readFile(root+`/assets/fonts/manrope-pdf-${weight}.ttf`)).toString('base64');
+resources.logo='data:image/png;base64,'+(await readFile(root+'/assets/verilex-logo.png')).toString('base64');
+const doc=renderReportPdf(data,resources,jsPDF,autoTable);const bytes=new Uint8Array(doc.output('arraybuffer'));
+assert.equal(Buffer.from(bytes.subarray(0,5)).toString(),'%PDF-');assert.ok(doc.getNumberOfPages()>=2);assert.ok(bytes.length>10000);assert.ok(doc.getFontList().Manrope.includes('normal') && doc.getFontList().Manrope.includes('bold'));
+if(process.argv[2])await writeFile(process.argv[2],bytes);
+const long=structuredClone(data);long.title='Uzun metin - Türkçe karakterler: ğüşöçı İĞÜŞÖÇ';long.content=Array(60).fill(data.content).join('\n\n').slice(0,50000);
+const large=renderReportPdf(long,resources,jsPDF,autoTable);assert.ok(large.getNumberOfPages()>doc.getNumberOfPages());
+console.log('5 PDF checks passed; Turkish font, branding and multipage rendering verified.');

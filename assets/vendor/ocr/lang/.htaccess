@@ -1,0 +1,4 @@
+<IfModule mod_mime.c>
+RemoveEncoding .gz
+AddType application/octet-stream .gz
+</IfModule>

@@ -7,6 +7,7 @@ header('Content-Type: application/json; charset=utf-8');
 header('Cache-Control: no-store');
 header('X-Robots-Tag: noindex, nofollow');
 function respond($data,int $code=200): void { http_response_code($code);echo json_encode($data,JSON_UNESCAPED_UNICODE|JSON_UNESCAPED_SLASHES|JSON_THROW_ON_ERROR);exit; }
+if(!schemaReady()) respond(['error'=>'Uygulama bakımda.'],503);
 $u=user();
 if(isset($_GET['guest']) && $_SERVER['REQUEST_METHOD']==='GET') {
     $a=guestReport();if(!$a) respond(['error'=>'Misafir raporu bulunamadı.'],404);
@@ -27,6 +28,7 @@ try {
  }
  if($method==='GET' && $id) {
     $a=findAnalysis($id,$u);if(!$a) respond(['error'=>'Analiz bulunamadı.'],404);
+    if((int)$a['user_id']!==(int)$u['id']) audit((int)$u['id'],'report_read',$id);
     $reviews=query('SELECT r.criterion,r.verdict,r.note,r.updated_at,u.name AS expert FROM reviews r JOIN users u ON u.id=r.expert_id WHERE analysis_id=?',[$id])->fetchAll();
     if(isset($_GET['download'])) header('Content-Disposition: attachment; filename="verilex-analiz-'.$id.'.json"');
     respond(['id'=>(int)$a['id'],'title'=>$a['title'],'sector'=>$a['sector'],'created_at'=>$a['created_at'],'analysis'=>$a['result'],'reviews'=>$reviews]);

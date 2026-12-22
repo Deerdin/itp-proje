@@ -1,0 +1,155 @@
+{
+  "metadata": {
+    "kind": "synthetic_unlabeled_pilot",
+    "label_origin": "awaiting independent human reviewers",
+    "expert_verified": false,
+    "used_for_tuning": false,
+    "purpose": "Coverage review only; not a legal compliance certificate."
+  },
+  "cases": [
+    {
+      "id": "VL-A33C0D278E",
+      "sector": "E-ticaret",
+      "title": "Kurgusal inceleme belgesi 01",
+      "text": "Veri sorumlusu Kurgusal Mağaza İşletmesi Anonim Şirketi olarak belirtilmiştir. Kimlik ve iletişim bilgileri siparişlerin hazırlanması, faturalandırılması ve teslimi amacıyla işlenir. Veriler web sitesindeki sipariş formu üzerinden, dijital kayıtlarda otomatik ve basılı kayıtlarda veri kayıt sisteminin parçası olan otomatik olmayan yöntemlerle elde edilir. İletişim verileri teslimat için kargo işletmelerine aktarılır. İşleme faaliyeti, ilgili işlemin sözleşmenin kurulması veya ifası için gerekli olduğu belirtilerek Kanunun 5. maddesindeki sözleşme şartına dayandırılmıştır. Kanunun 11. maddesi kapsamında kişisel verilerin işlenip işlenmediğini öğrenme, işlenmişse bilgi isteme, işleme amacını ve amaca uygun kullanımı öğrenme, yurt içinde veya dışında verilerin aktarıldığı kişileri öğrenme, eksik veya yanlış kayıtları düzelttirme, kanuni koşullarda silme veya yok etme isteme, düzeltme ve silme işlemlerinin alıcılara bildirilmesini isteme, yalnızca otomatik analiz sonucu aleyhe doğan sonuca itiraz ve kanuna aykırı işleme nedeniyle zararın giderilmesini talep etme hakları vardır. Başvurular kvkk@kurgu-1.example.test adresine veya işletmenin kurgusal başvuru noktasına iletilebilir. Başvuru kayıtları işlem kapandıktan sonra iki yıl saklanır; bu sürenin sonunda başka bir yasal saklama gerekçesi yoksa silinir."
+    },
+    {
+      "id": "VL-8C4E5A6E20",
+      "sector": "E-ticaret",
+      "title": "Kurgusal inceleme belgesi 02",
+      "text": "Bu açıklama kurgusal bir e-ticaret hizmetine ilişkindir. Bilgiler hizmetin geliştirilmesi ve gerektiğinde düşünülebilecek diğer amaçlarla kullanılır. Veriler kanuna uygun şekilde elde edilir. Gerekli görülürse ilgili üçüncü kişilerle paylaşılabilir. Hukuki sebep yürürlükteki mevzuattır. Haklarınız ilgili kanunda yer alır. Başvurularınız değerlendirilecektir. Kayıtlar ihtiyaca göre saklanır."
+    },
+    {
+      "id": "VL-D54DE392BB",
+      "sector": "E-ticaret",
+      "title": "Kurgusal inceleme belgesi 03",
+      "text": "Veri sorumlusunun kimliği\nKurgusal Mağaza İşletmesi Anonim Şirketi\n\nİşleme amaçları\nİletişim ve işlem bilgileri siparişlerin hazırlanması, faturalandırılması ve teslimi için kullanılır.\n\nToplama yöntemleri\nWeb sitesindeki sipariş formu aracılığıyla otomatik dijital kayıt ve kayıt sistemine dahil basılı form yöntemi kullanılır.\n\nAktarım ve alıcı grupları\nİletişim verileri teslimat için kargo işletmelerine gönderilir.\n\nHukuki sebepler\nİşleme, sözleşmenin kurulması ve ifası için gerekli olduğu açıklanarak Kanunun 5. maddesine dayandırılır.\n\nİlgili kişinin hakları\nİşlenip işlenmediğini öğrenme, bilgi isteme, düzeltilmesini ve silinmesini talep etme hakları belirtilmiştir.\n\nBaşvuru kanalları\nkvkk@kurgu-1.example.test\n\nSaklama süresi\nİşlem sona erdikten sonra iki yıl; devam eden bir kanuni yükümlülük varsa bu yükümlülük süresince."
+    },
+    {
+      "id": "VL-092B4CF5CC",
+      "sector": "E-ticaret",
+      "title": "Kurgusal inceleme belgesi 04",
+      "text": "Veri sorumlusu Kurgusal Mağaza İşletmesi Anonim Şirketi olarak açıklanmıştır. Kişisel veriler siparişlerin hazırlanması, faturalandırılması ve teslimi amacıyla işlenir. Bu amaçla veri işlenmediği de metnin bir sonraki bölümünde belirtilmektedir. Veriler web sitesindeki sipariş formu üzerinden toplanır. Kişisel verilerin hiçbir alıcıya aktarılmadığı söylenmektedir. Aynı kapsamda iletişim bilgilerinin teslimat için kargo işletmelerine aktarıldığı da yazılıdır. Hukuki sebep hakkında ayrıntı verilmemiştir. İlgili kişi haklarının bulunmadığı belirtilmektedir. Başvurular için bir adres açıklanmamıştır. Verilerin süresiz tutulacağı, bunun yanında iki yıl sonunda tüm kayıtların silineceği ifade edilmektedir."
+    },
+    {
+      "id": "VL-FFD9FB8FFD",
+      "sector": "Finans",
+      "title": "Kurgusal inceleme belgesi 05",
+      "text": "Veri sorumlusu Kurgusal Finans İşletmesi Anonim Şirketi olarak belirtilmiştir. Kimlik ve iletişim bilgileri hesap açılış başvurularının değerlendirilmesi ve ödeme işlemlerinin yürütülmesi amacıyla işlenir. Veriler mobil başvuru ekranı ve şubedeki yazılı formlar üzerinden, dijital kayıtlarda otomatik ve basılı kayıtlarda veri kayıt sisteminin parçası olan otomatik olmayan yöntemlerle elde edilir. İletişim verileri ödeme hizmetinin yürütülmesi için hizmet sağlayıcılara aktarılır. İşleme faaliyeti, ilgili işlemin sözleşmenin kurulması veya ifası için gerekli olduğu belirtilerek Kanunun 5. maddesindeki sözleşme şartına dayandırılmıştır. Kanunun 11. maddesi kapsamında kişisel verilerin işlenip işlenmediğini öğrenme, işlenmişse bilgi isteme, işleme amacını ve amaca uygun kullanımı öğrenme, yurt içinde veya dışında verilerin aktarıldığı kişileri öğrenme, eksik veya yanlış kayıtları düzelttirme, kanuni koşullarda silme veya yok etme isteme, düzeltme ve silme işlemlerinin alıcılara bildirilmesini isteme, yalnızca otomatik analiz sonucu aleyhe doğan sonuca itiraz ve kanuna aykırı işleme nedeniyle zararın giderilmesini talep etme hakları vardır. Başvurular kvkk@kurgu-2.example.test adresine veya işletmenin kurgusal başvuru noktasına iletilebilir. Başvuru kayıtları işlem kapandıktan sonra iki yıl saklanır; bu sürenin sonunda başka bir yasal saklama gerekçesi yoksa silinir."
+    },
+    {
+      "id": "VL-8FE226726F",
+      "sector": "Finans",
+      "title": "Kurgusal inceleme belgesi 06",
+      "text": "Bu açıklama kurgusal bir finans hizmetine ilişkindir. Bilgiler hizmetin geliştirilmesi ve gerektiğinde düşünülebilecek diğer amaçlarla kullanılır. Veriler kanuna uygun şekilde elde edilir. Gerekli görülürse ilgili üçüncü kişilerle paylaşılabilir. Hukuki sebep yürürlükteki mevzuattır. Haklarınız ilgili kanunda yer alır. Başvurularınız değerlendirilecektir. Kayıtlar ihtiyaca göre saklanır."
+    },
+    {
+      "id": "VL-BAE343190C",
+      "sector": "Finans",
+      "title": "Kurgusal inceleme belgesi 07",
+      "text": "Veri sorumlusunun kimliği\nKurgusal Finans İşletmesi Anonim Şirketi\n\nİşleme amaçları\nİletişim ve işlem bilgileri hesap açılış başvurularının değerlendirilmesi ve ödeme işlemlerinin yürütülmesi için kullanılır.\n\nToplama yöntemleri\nMobil başvuru ekranı ve şubedeki yazılı formlar aracılığıyla otomatik dijital kayıt ve kayıt sistemine dahil basılı form yöntemi kullanılır.\n\nAktarım ve alıcı grupları\nİletişim verileri ödeme hizmetinin yürütülmesi için hizmet sağlayıcılara gönderilir.\n\nHukuki sebepler\nİşleme, sözleşmenin kurulması ve ifası için gerekli olduğu açıklanarak Kanunun 5. maddesine dayandırılır.\n\nİlgili kişinin hakları\nİşlenip işlenmediğini öğrenme, bilgi isteme, düzeltilmesini ve silinmesini talep etme hakları belirtilmiştir.\n\nBaşvuru kanalları\nkvkk@kurgu-2.example.test\n\nSaklama süresi\nİşlem sona erdikten sonra iki yıl; devam eden bir kanuni yükümlülük varsa bu yükümlülük süresince."
+    },
+    {
+      "id": "VL-B53786AFE2",
+      "sector": "Finans",
+      "title": "Kurgusal inceleme belgesi 08",
+      "text": "Veri sorumlusu Kurgusal Finans İşletmesi Anonim Şirketi olarak açıklanmıştır. Kişisel veriler hesap açılış başvurularının değerlendirilmesi ve ödeme işlemlerinin yürütülmesi amacıyla işlenir. Bu amaçla veri işlenmediği de metnin bir sonraki bölümünde belirtilmektedir. Veriler mobil başvuru ekranı ve şubedeki yazılı formlar üzerinden toplanır. Kişisel verilerin hiçbir alıcıya aktarılmadığı söylenmektedir. Aynı kapsamda iletişim bilgilerinin ödeme hizmetinin yürütülmesi için hizmet sağlayıcılara aktarıldığı da yazılıdır. Hukuki sebep hakkında ayrıntı verilmemiştir. İlgili kişi haklarının bulunmadığı belirtilmektedir. Başvurular için bir adres açıklanmamıştır. Verilerin süresiz tutulacağı, bunun yanında iki yıl sonunda tüm kayıtların silineceği ifade edilmektedir."
+    },
+    {
+      "id": "VL-797C0542D9",
+      "sector": "Sağlık",
+      "title": "Kurgusal inceleme belgesi 09",
+      "text": "Veri sorumlusu Kurgusal Sağlık İşletmesi Anonim Şirketi olarak belirtilmiştir. Kimlik ve iletişim bilgileri randevu planlanması ve tedavi hizmetlerinin sunulması amacıyla işlenir. Veriler hasta kayıt formu ve randevu telefonu üzerinden, dijital kayıtlarda otomatik ve basılı kayıtlarda veri kayıt sisteminin parçası olan otomatik olmayan yöntemlerle elde edilir. İletişim verileri tetkik hizmetinin yürütülmesi için anlaşmalı laboratuvarlara aktarılır. İşleme faaliyeti, ilgili işlemin sözleşmenin kurulması veya ifası için gerekli olduğu belirtilerek Kanunun 5. maddesindeki sözleşme şartına dayandırılmıştır. Kanunun 11. maddesi kapsamında kişisel verilerin işlenip işlenmediğini öğrenme, işlenmişse bilgi isteme, işleme amacını ve amaca uygun kullanımı öğrenme, yurt içinde veya dışında verilerin aktarıldığı kişileri öğrenme, eksik veya yanlış kayıtları düzelttirme, kanuni koşullarda silme veya yok etme isteme, düzeltme ve silme işlemlerinin alıcılara bildirilmesini isteme, yalnızca otomatik analiz sonucu aleyhe doğan sonuca itiraz ve kanuna aykırı işleme nedeniyle zararın giderilmesini talep etme hakları vardır. Başvurular kvkk@kurgu-3.example.test adresine veya işletmenin kurgusal başvuru noktasına iletilebilir. Başvuru kayıtları işlem kapandıktan sonra iki yıl saklanır; bu sürenin sonunda başka bir yasal saklama gerekçesi yoksa silinir."
+    },
+    {
+      "id": "VL-6D30596666",
+      "sector": "Sağlık",
+      "title": "Kurgusal inceleme belgesi 10",
+      "text": "Bu açıklama kurgusal bir sağlık hizmetine ilişkindir. Bilgiler hizmetin geliştirilmesi ve gerektiğinde düşünülebilecek diğer amaçlarla kullanılır. Veriler kanuna uygun şekilde elde edilir. Gerekli görülürse ilgili üçüncü kişilerle paylaşılabilir. Hukuki sebep yürürlükteki mevzuattır. Haklarınız ilgili kanunda yer alır. Başvurularınız değerlendirilecektir. Kayıtlar ihtiyaca göre saklanır."
+    },
+    {
+      "id": "VL-6CA2598576",
+      "sector": "Sağlık",
+      "title": "Kurgusal inceleme belgesi 11",
+      "text": "Veri sorumlusunun kimliği\nKurgusal Sağlık İşletmesi Anonim Şirketi\n\nİşleme amaçları\nİletişim ve işlem bilgileri randevu planlanması ve tedavi hizmetlerinin sunulması için kullanılır.\n\nToplama yöntemleri\nHasta kayıt formu ve randevu telefonu aracılığıyla otomatik dijital kayıt ve kayıt sistemine dahil basılı form yöntemi kullanılır.\n\nAktarım ve alıcı grupları\nİletişim verileri tetkik hizmetinin yürütülmesi için anlaşmalı laboratuvarlara gönderilir.\n\nHukuki sebepler\nİşleme, sözleşmenin kurulması ve ifası için gerekli olduğu açıklanarak Kanunun 5. maddesine dayandırılır.\n\nİlgili kişinin hakları\nİşlenip işlenmediğini öğrenme, bilgi isteme, düzeltilmesini ve silinmesini talep etme hakları belirtilmiştir.\n\nBaşvuru kanalları\nkvkk@kurgu-3.example.test\n\nSaklama süresi\nİşlem sona erdikten sonra iki yıl; devam eden bir kanuni yükümlülük varsa bu yükümlülük süresince."
+    },
+    {
+      "id": "VL-DFC128661D",
+      "sector": "Sağlık",
+      "title": "Kurgusal inceleme belgesi 12",
+      "text": "Veri sorumlusu Kurgusal Sağlık İşletmesi Anonim Şirketi olarak açıklanmıştır. Kişisel veriler randevu planlanması ve tedavi hizmetlerinin sunulması amacıyla işlenir. Bu amaçla veri işlenmediği de metnin bir sonraki bölümünde belirtilmektedir. Veriler hasta kayıt formu ve randevu telefonu üzerinden toplanır. Kişisel verilerin hiçbir alıcıya aktarılmadığı söylenmektedir. Aynı kapsamda iletişim bilgilerinin tetkik hizmetinin yürütülmesi için anlaşmalı laboratuvarlara aktarıldığı da yazılıdır. Hukuki sebep hakkında ayrıntı verilmemiştir. İlgili kişi haklarının bulunmadığı belirtilmektedir. Başvurular için bir adres açıklanmamıştır. Verilerin süresiz tutulacağı, bunun yanında iki yıl sonunda tüm kayıtların silineceği ifade edilmektedir."
+    },
+    {
+      "id": "VL-CF33674C4D",
+      "sector": "Eğitim",
+      "title": "Kurgusal inceleme belgesi 13",
+      "text": "Veri sorumlusu Kurgusal Akademi İşletmesi Anonim Şirketi olarak belirtilmiştir. Kimlik ve iletişim bilgileri öğrenci kayıtlarının tutulması ve sınav organizasyonunun yürütülmesi amacıyla işlenir. Veriler kayıt portalı ve basılı başvuru formu üzerinden, dijital kayıtlarda otomatik ve basılı kayıtlarda veri kayıt sisteminin parçası olan otomatik olmayan yöntemlerle elde edilir. İletişim verileri eğitim platformunun işletilmesi için teknik hizmet sağlayıcılara aktarılır. İşleme faaliyeti, ilgili işlemin sözleşmenin kurulması veya ifası için gerekli olduğu belirtilerek Kanunun 5. maddesindeki sözleşme şartına dayandırılmıştır. Kanunun 11. maddesi kapsamında kişisel verilerin işlenip işlenmediğini öğrenme, işlenmişse bilgi isteme, işleme amacını ve amaca uygun kullanımı öğrenme, yurt içinde veya dışında verilerin aktarıldığı kişileri öğrenme, eksik veya yanlış kayıtları düzelttirme, kanuni koşullarda silme veya yok etme isteme, düzeltme ve silme işlemlerinin alıcılara bildirilmesini isteme, yalnızca otomatik analiz sonucu aleyhe doğan sonuca itiraz ve kanuna aykırı işleme nedeniyle zararın giderilmesini talep etme hakları vardır. Başvurular kvkk@kurgu-4.example.test adresine veya işletmenin kurgusal başvuru noktasına iletilebilir. Başvuru kayıtları işlem kapandıktan sonra iki yıl saklanır; bu sürenin sonunda başka bir yasal saklama gerekçesi yoksa silinir."
+    },
+    {
+      "id": "VL-6DB5AB3303",
+      "sector": "Eğitim",
+      "title": "Kurgusal inceleme belgesi 14",
+      "text": "Bu açıklama kurgusal bir eğitim hizmetine ilişkindir. Bilgiler hizmetin geliştirilmesi ve gerektiğinde düşünülebilecek diğer amaçlarla kullanılır. Veriler kanuna uygun şekilde elde edilir. Gerekli görülürse ilgili üçüncü kişilerle paylaşılabilir. Hukuki sebep yürürlükteki mevzuattır. Haklarınız ilgili kanunda yer alır. Başvurularınız değerlendirilecektir. Kayıtlar ihtiyaca göre saklanır."
+    },
+    {
+      "id": "VL-151A7DADCF",
+      "sector": "Eğitim",
+      "title": "Kurgusal inceleme belgesi 15",
+      "text": "Veri sorumlusunun kimliği\nKurgusal Akademi İşletmesi Anonim Şirketi\n\nİşleme amaçları\nİletişim ve işlem bilgileri öğrenci kayıtlarının tutulması ve sınav organizasyonunun yürütülmesi için kullanılır.\n\nToplama yöntemleri\nKayıt portalı ve basılı başvuru formu aracılığıyla otomatik dijital kayıt ve kayıt sistemine dahil basılı form yöntemi kullanılır.\n\nAktarım ve alıcı grupları\nİletişim verileri eğitim platformunun işletilmesi için teknik hizmet sağlayıcılara gönderilir.\n\nHukuki sebepler\nİşleme, sözleşmenin kurulması ve ifası için gerekli olduğu açıklanarak Kanunun 5. maddesine dayandırılır.\n\nİlgili kişinin hakları\nİşlenip işlenmediğini öğrenme, bilgi isteme, düzeltilmesini ve silinmesini talep etme hakları belirtilmiştir.\n\nBaşvuru kanalları\nkvkk@kurgu-4.example.test\n\nSaklama süresi\nİşlem sona erdikten sonra iki yıl; devam eden bir kanuni yükümlülük varsa bu yükümlülük süresince."
+    },
+    {
+      "id": "VL-F2CA2BAA53",
+      "sector": "Eğitim",
+      "title": "Kurgusal inceleme belgesi 16",
+      "text": "Veri sorumlusu Kurgusal Akademi İşletmesi Anonim Şirketi olarak açıklanmıştır. Kişisel veriler öğrenci kayıtlarının tutulması ve sınav organizasyonunun yürütülmesi amacıyla işlenir. Bu amaçla veri işlenmediği de metnin bir sonraki bölümünde belirtilmektedir. Veriler kayıt portalı ve basılı başvuru formu üzerinden toplanır. Kişisel verilerin hiçbir alıcıya aktarılmadığı söylenmektedir. Aynı kapsamda iletişim bilgilerinin eğitim platformunun işletilmesi için teknik hizmet sağlayıcılara aktarıldığı da yazılıdır. Hukuki sebep hakkında ayrıntı verilmemiştir. İlgili kişi haklarının bulunmadığı belirtilmektedir. Başvurular için bir adres açıklanmamıştır. Verilerin süresiz tutulacağı, bunun yanında iki yıl sonunda tüm kayıtların silineceği ifade edilmektedir."
+    },
+    {
+      "id": "VL-0004447330",
+      "sector": "Teknoloji",
+      "title": "Kurgusal inceleme belgesi 17",
+      "text": "Veri sorumlusu Kurgusal Yazılım İşletmesi Anonim Şirketi olarak belirtilmiştir. Kimlik ve iletişim bilgileri teknik destek taleplerinin yanıtlanması ve hesap güvenliğinin sağlanması amacıyla işlenir. Veriler destek formu ve uygulama içindeki güvenlik kayıtları üzerinden, dijital kayıtlarda otomatik ve basılı kayıtlarda veri kayıt sisteminin parçası olan otomatik olmayan yöntemlerle elde edilir. İletişim verileri destek hizmetinin yürütülmesi için barındırma hizmeti sağlayıcılara aktarılır. İşleme faaliyeti, ilgili işlemin sözleşmenin kurulması veya ifası için gerekli olduğu belirtilerek Kanunun 5. maddesindeki sözleşme şartına dayandırılmıştır. Kanunun 11. maddesi kapsamında kişisel verilerin işlenip işlenmediğini öğrenme, işlenmişse bilgi isteme, işleme amacını ve amaca uygun kullanımı öğrenme, yurt içinde veya dışında verilerin aktarıldığı kişileri öğrenme, eksik veya yanlış kayıtları düzelttirme, kanuni koşullarda silme veya yok etme isteme, düzeltme ve silme işlemlerinin alıcılara bildirilmesini isteme, yalnızca otomatik analiz sonucu aleyhe doğan sonuca itiraz ve kanuna aykırı işleme nedeniyle zararın giderilmesini talep etme hakları vardır. Başvurular kvkk@kurgu-5.example.test adresine veya işletmenin kurgusal başvuru noktasına iletilebilir. Başvuru kayıtları işlem kapandıktan sonra iki yıl saklanır; bu sürenin sonunda başka bir yasal saklama gerekçesi yoksa silinir."
+    },
+    {
+      "id": "VL-DBA5F25F27",
+      "sector": "Teknoloji",
+      "title": "Kurgusal inceleme belgesi 18",
+      "text": "Bu açıklama kurgusal bir teknoloji hizmetine ilişkindir. Bilgiler hizmetin geliştirilmesi ve gerektiğinde düşünülebilecek diğer amaçlarla kullanılır. Veriler kanuna uygun şekilde elde edilir. Gerekli görülürse ilgili üçüncü kişilerle paylaşılabilir. Hukuki sebep yürürlükteki mevzuattır. Haklarınız ilgili kanunda yer alır. Başvurularınız değerlendirilecektir. Kayıtlar ihtiyaca göre saklanır."
+    },
+    {
+      "id": "VL-5811D74931",
+      "sector": "Teknoloji",
+      "title": "Kurgusal inceleme belgesi 19",
+      "text": "Veri sorumlusunun kimliği\nKurgusal Yazılım İşletmesi Anonim Şirketi\n\nİşleme amaçları\nİletişim ve işlem bilgileri teknik destek taleplerinin yanıtlanması ve hesap güvenliğinin sağlanması için kullanılır.\n\nToplama yöntemleri\nDestek formu ve uygulama içindeki güvenlik kayıtları aracılığıyla otomatik dijital kayıt ve kayıt sistemine dahil basılı form yöntemi kullanılır.\n\nAktarım ve alıcı grupları\nİletişim verileri destek hizmetinin yürütülmesi için barındırma hizmeti sağlayıcılara gönderilir.\n\nHukuki sebepler\nİşleme, sözleşmenin kurulması ve ifası için gerekli olduğu açıklanarak Kanunun 5. maddesine dayandırılır.\n\nİlgili kişinin hakları\nİşlenip işlenmediğini öğrenme, bilgi isteme, düzeltilmesini ve silinmesini talep etme hakları belirtilmiştir.\n\nBaşvuru kanalları\nkvkk@kurgu-5.example.test\n\nSaklama süresi\nİşlem sona erdikten sonra iki yıl; devam eden bir kanuni yükümlülük varsa bu yükümlülük süresince."
+    },
+    {
+      "id": "VL-C41694B634",
+      "sector": "Teknoloji",
+      "title": "Kurgusal inceleme belgesi 20",
+      "text": "Veri sorumlusu Kurgusal Yazılım İşletmesi Anonim Şirketi olarak açıklanmıştır. Kişisel veriler teknik destek taleplerinin yanıtlanması ve hesap güvenliğinin sağlanması amacıyla işlenir. Bu amaçla veri işlenmediği de metnin bir sonraki bölümünde belirtilmektedir. Veriler destek formu ve uygulama içindeki güvenlik kayıtları üzerinden toplanır. Kişisel verilerin hiçbir alıcıya aktarılmadığı söylenmektedir. Aynı kapsamda iletişim bilgilerinin destek hizmetinin yürütülmesi için barındırma hizmeti sağlayıcılara aktarıldığı da yazılıdır. Hukuki sebep hakkında ayrıntı verilmemiştir. İlgili kişi haklarının bulunmadığı belirtilmektedir. Başvurular için bir adres açıklanmamıştır. Verilerin süresiz tutulacağı, bunun yanında iki yıl sonunda tüm kayıtların silineceği ifade edilmektedir."
+    },
+    {
+      "id": "VL-DAC27FDBD4",
+      "sector": "Diğer",
+      "title": "Kurgusal inceleme belgesi 21",
+      "text": "Veri sorumlusu Kurgusal Tesis İşletmesi Anonim Şirketi olarak belirtilmiştir. Kimlik ve iletişim bilgileri ziyaretçi girişlerinin yönetilmesi ve fiziksel alan güvenliğinin sağlanması amacıyla işlenir. Veriler danışmadaki ziyaretçi formu ve giriş kamerası üzerinden, dijital kayıtlarda otomatik ve basılı kayıtlarda veri kayıt sisteminin parçası olan otomatik olmayan yöntemlerle elde edilir. İletişim verileri giriş güvenliğinin sağlanması için güvenlik hizmeti sağlayıcısına aktarılır. İşleme faaliyeti, ilgili işlemin sözleşmenin kurulması veya ifası için gerekli olduğu belirtilerek Kanunun 5. maddesindeki sözleşme şartına dayandırılmıştır. Kanunun 11. maddesi kapsamında kişisel verilerin işlenip işlenmediğini öğrenme, işlenmişse bilgi isteme, işleme amacını ve amaca uygun kullanımı öğrenme, yurt içinde veya dışında verilerin aktarıldığı kişileri öğrenme, eksik veya yanlış kayıtları düzelttirme, kanuni koşullarda silme veya yok etme isteme, düzeltme ve silme işlemlerinin alıcılara bildirilmesini isteme, yalnızca otomatik analiz sonucu aleyhe doğan sonuca itiraz ve kanuna aykırı işleme nedeniyle zararın giderilmesini talep etme hakları vardır. Başvurular kvkk@kurgu-6.example.test adresine veya işletmenin kurgusal başvuru noktasına iletilebilir. Başvuru kayıtları işlem kapandıktan sonra iki yıl saklanır; bu sürenin sonunda başka bir yasal saklama gerekçesi yoksa silinir."
+    },
+    {
+      "id": "VL-4BD5CB5825",
+      "sector": "Diğer",
+      "title": "Kurgusal inceleme belgesi 22",
+      "text": "Bu açıklama kurgusal bir diğer hizmetine ilişkindir. Bilgiler hizmetin geliştirilmesi ve gerektiğinde düşünülebilecek diğer amaçlarla kullanılır. Veriler kanuna uygun şekilde elde edilir. Gerekli görülürse ilgili üçüncü kişilerle paylaşılabilir. Hukuki sebep yürürlükteki mevzuattır. Haklarınız ilgili kanunda yer alır. Başvurularınız değerlendirilecektir. Kayıtlar ihtiyaca göre saklanır."
+    },
+    {
+      "id": "VL-DA353795D5",
+      "sector": "Diğer",
+      "title": "Kurgusal inceleme belgesi 23",
+      "text": "Veri sorumlusunun kimliği\nKurgusal Tesis İşletmesi Anonim Şirketi\n\nİşleme amaçları\nİletişim ve işlem bilgileri ziyaretçi girişlerinin yönetilmesi ve fiziksel alan güvenliğinin sağlanması için kullanılır.\n\nToplama yöntemleri\nDanışmadaki ziyaretçi formu ve giriş kamerası aracılığıyla otomatik dijital kayıt ve kayıt sistemine dahil basılı form yöntemi kullanılır.\n\nAktarım ve alıcı grupları\nİletişim verileri giriş güvenliğinin sağlanması için güvenlik hizmeti sağlayıcısına gönderilir.\n\nHukuki sebepler\nİşleme, sözleşmenin kurulması ve ifası için gerekli olduğu açıklanarak Kanunun 5. maddesine dayandırılır.\n\nİlgili kişinin hakları\nİşlenip işlenmediğini öğrenme, bilgi isteme, düzeltilmesini ve silinmesini talep etme hakları belirtilmiştir.\n\nBaşvuru kanalları\nkvkk@kurgu-6.example.test\n\nSaklama süresi\nİşlem sona erdikten sonra iki yıl; devam eden bir kanuni yükümlülük varsa bu yükümlülük süresince."
+    },
+    {
+      "id": "VL-12AAAF4BF7",
+      "sector": "Diğer",
+      "title": "Kurgusal inceleme belgesi 24",
+      "text": "Veri sorumlusu Kurgusal Tesis İşletmesi Anonim Şirketi olarak açıklanmıştır. Kişisel veriler ziyaretçi girişlerinin yönetilmesi ve fiziksel alan güvenliğinin sağlanması amacıyla işlenir. Bu amaçla veri işlenmediği de metnin bir sonraki bölümünde belirtilmektedir. Veriler danışmadaki ziyaretçi formu ve giriş kamerası üzerinden toplanır. Kişisel verilerin hiçbir alıcıya aktarılmadığı söylenmektedir. Aynı kapsamda iletişim bilgilerinin giriş güvenliğinin sağlanması için güvenlik hizmeti sağlayıcısına aktarıldığı da yazılıdır. Hukuki sebep hakkında ayrıntı verilmemiştir. İlgili kişi haklarının bulunmadığı belirtilmektedir. Başvurular için bir adres açıklanmamıştır. Verilerin süresiz tutulacağı, bunun yanında iki yıl sonunda tüm kayıtların silineceği ifade edilmektedir."
+    }
+  ]
+}

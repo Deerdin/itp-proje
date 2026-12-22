@@ -1,0 +1,491 @@
+{
+  "metadata": {
+    "kind": "synthetic",
+    "label_origin": "developer-defined regression expectations; not independent legal expert labels",
+    "expert_verified": false
+  },
+  "cases": [
+    {
+      "id": "identity-company",
+      "sector": "Diğer",
+      "text": "Veri sorumlusu Örnek Anonim Şirketidir.",
+      "expected": {
+        "identity": "found"
+      }
+    },
+    {
+      "id": "identity-denial",
+      "sector": "Diğer",
+      "text": "Veri sorumlusu Örnek Anonim Şirketi değildir.",
+      "expected": {
+        "identity": "missing"
+      }
+    },
+    {
+      "id": "identity-undisclosed",
+      "sector": "Diğer",
+      "text": "Veri sorumlusunun kimliği belirtilmemiştir.",
+      "expected": {
+        "identity": "missing"
+      }
+    },
+    {
+      "id": "identity-generic",
+      "sector": "Diğer",
+      "text": "Veri sorumlusu başvuru yapmalıdır.",
+      "expected": {
+        "identity": "partial"
+      }
+    },
+    {
+      "id": "purpose-specific",
+      "sector": "Diğer",
+      "text": "Kişisel veriler sipariş amacıyla işlenir.",
+      "expected": {
+        "purpose": "found"
+      }
+    },
+    {
+      "id": "purpose-denial",
+      "sector": "Diğer",
+      "text": "Kişisel veriler sipariş amacıyla işlenmez.",
+      "expected": {
+        "purpose": "missing"
+      }
+    },
+    {
+      "id": "purpose-denial-progressive",
+      "sector": "Diğer",
+      "text": "Kişisel veriler faturalama amacıyla işlenmemektedir.",
+      "expected": {
+        "purpose": "missing"
+      }
+    },
+    {
+      "id": "purpose-vague",
+      "sector": "Diğer",
+      "text": "Her türlü amaç için veriler işlenir.",
+      "expected": {
+        "purpose": "partial"
+      }
+    },
+    {
+      "id": "transfer-specific",
+      "sector": "Diğer",
+      "text": "Veriler teslimat amacıyla kargo şirketlerine aktarılır.",
+      "expected": {
+        "transfer": "found"
+      }
+    },
+    {
+      "id": "transfer-denied",
+      "sector": "Diğer",
+      "text": "Kişisel veriler üçüncü kişilere aktarılmaz.",
+      "expected": {
+        "transfer": "found"
+      }
+    },
+    {
+      "id": "transfer-unrelated-uppercase",
+      "sector": "Diğer",
+      "text": "Veriler iş ortaklarına aktarılır. Sipariş amacıyla bilgi işlenir.",
+      "expected": {
+        "transfer": "partial"
+      }
+    },
+    {
+      "id": "transfer-unrelated-lowercase",
+      "sector": "Diğer",
+      "text": "Veriler iş ortaklarına aktarılır. sipariş amacıyla bilgi işlenir.",
+      "expected": {
+        "transfer": "partial"
+      }
+    },
+    {
+      "id": "transfer-contradiction",
+      "sector": "Diğer",
+      "text": "Kişisel veriler aktarılmaz. Kişisel veriler teslimat amacıyla kargo şirketlerine aktarılır.",
+      "expected": {
+        "transfer": "partial"
+      }
+    },
+    {
+      "id": "identity-contradiction",
+      "sector": "Diğer",
+      "text": "Veri sorumlusu Örnek Anonim Şirketidir. Veri sorumlusu Örnek Anonim Şirketi değildir.",
+      "expected": {
+        "identity": "partial"
+      }
+    },
+    {
+      "id": "collection-mobile",
+      "sector": "Diğer",
+      "text": "Bilgiler mobil uygulama üzerinden toplanmaktadır.",
+      "expected": {
+        "collection": "found"
+      }
+    },
+    {
+      "id": "collection-denied",
+      "sector": "Diğer",
+      "text": "Bilgiler mobil uygulama üzerinden toplanmamaktadır.",
+      "expected": {
+        "collection": "missing"
+      }
+    },
+    {
+      "id": "collection-form-substring",
+      "sector": "Diğer",
+      "text": "Platform üzerinden veriler toplanır.",
+      "expected": {
+        "collection": "partial"
+      }
+    },
+    {
+      "id": "legal-specific",
+      "sector": "Diğer",
+      "text": "Hukuki sebep sözleşmenin kurulması ve ifasıdır.",
+      "expected": {
+        "legal": "found"
+      }
+    },
+    {
+      "id": "legal-ordinal",
+      "sector": "Diğer",
+      "text": "Kanunun 5. maddesi kapsamında hukuki sebep sözleşmenin kurulması ve ifasıdır.",
+      "expected": {
+        "legal": "found"
+      }
+    },
+    {
+      "id": "legal-generic",
+      "sector": "Diğer",
+      "text": "İşlemenin hukuki sebebi sözleşmedir.",
+      "expected": {
+        "legal": "partial"
+      }
+    },
+    {
+      "id": "legal-denied",
+      "sector": "Diğer",
+      "text": "Hukuki sebep sözleşmenin ifası değildir.",
+      "expected": {
+        "legal": "missing"
+      }
+    },
+    {
+      "id": "rights-specific",
+      "sector": "Diğer",
+      "text": "Kanunun 11. maddesi gereği işlenip işlenmediğini öğrenme, bilgi talep etme, silinmesini ve düzeltilmesini isteme haklarınız vardır.",
+      "expected": {
+        "rights": "found"
+      }
+    },
+    {
+      "id": "rights-denied",
+      "sector": "Diğer",
+      "text": "Haklarınız kapsamında bilgi talep edemezsiniz ve düzeltilmesini isteyemezsiniz.",
+      "expected": {
+        "rights": "missing"
+      }
+    },
+    {
+      "id": "contact-address",
+      "sector": "Diğer",
+      "text": "Başvurularınızı kvkk@example.test adresine iletin.",
+      "expected": {
+        "contact": "found"
+      }
+    },
+    {
+      "id": "retention-specific",
+      "sector": "Diğer",
+      "text": "Veriler 3 yıl saklanır ve sonra silinir.",
+      "expected": {
+        "retention": "found"
+      }
+    },
+    {
+      "id": "retention-indefinite",
+      "sector": "Diğer",
+      "text": "Veriler süresiz saklanır.",
+      "expected": {
+        "retention": "partial"
+      }
+    },
+    {
+      "id": "abbreviation",
+      "sector": "Diğer",
+      "text": "Veri sorumlusu Örnek A.Ş. şirketidir. Başvurular yazılıdır.",
+      "expected": {
+        "identity": "found"
+      }
+    },
+    {
+      "id": "identity-person",
+      "sector": "Diğer",
+      "text": "Veri sorumlusu Mehmet Yılmaz'dır.",
+      "expected": {
+        "identity": "found"
+      }
+    },
+    {
+      "id": "identity-person-label",
+      "sector": "Diğer",
+      "text": "Veri sorumlusu: Ayşe Demir.",
+      "expected": {
+        "identity": "found"
+      }
+    },
+    {
+      "id": "identity-person-denial",
+      "sector": "Diğer",
+      "text": "Veri sorumlusu Mehmet Yılmaz değildir.",
+      "expected": {
+        "identity": "missing"
+      }
+    },
+    {
+      "id": "identity-no-person",
+      "sector": "Diğer",
+      "text": "Veri sorumlusu Başvuru Yapmalıdır.",
+      "expected": {
+        "identity": "partial"
+      }
+    },
+    {
+      "id": "purpose-heading",
+      "sector": "Diğer",
+      "text": "İşleme amaçları\nSiparişlerin hazırlanması, teslimatı ve fatura düzenlenmesi.",
+      "expected": {
+        "purpose": "found"
+      }
+    },
+    {
+      "id": "identity-heading",
+      "sector": "Diğer",
+      "text": "Veri sorumlusunun kimliği\nKurgusal Örnek Anonim Şirketi.",
+      "expected": {
+        "identity": "found"
+      }
+    },
+    {
+      "id": "collection-heading",
+      "sector": "Diğer",
+      "text": "Toplama yöntemleri\nWeb sitesi formu üzerinden elektronik ortamda.",
+      "expected": {
+        "collection": "found"
+      }
+    },
+    {
+      "id": "transfer-heading",
+      "sector": "Diğer",
+      "text": "Aktarım ve alıcı grupları\nKargo şirketlerine teslimat amacıyla.",
+      "expected": {
+        "transfer": "found"
+      }
+    },
+    {
+      "id": "legal-heading",
+      "sector": "Diğer",
+      "text": "Hukuki sebepler\nSözleşmenin kurulması ve ifası.",
+      "expected": {
+        "legal": "found"
+      }
+    },
+    {
+      "id": "contact-heading",
+      "sector": "Diğer",
+      "text": "Başvuru kanalları\nkvkk@example.test",
+      "expected": {
+        "contact": "found"
+      }
+    },
+    {
+      "id": "retention-heading",
+      "sector": "Diğer",
+      "text": "Saklama süresi\n3 yıl, ardından imha.",
+      "expected": {
+        "retention": "found"
+      }
+    },
+    {
+      "id": "purpose-section-boundary",
+      "sector": "Diğer",
+      "text": "İşleme amaçları\nHizmetleri geliştirmek.\nAktarım ve alıcı grupları\nSiparişlerin teslimatı için kargo şirketlerine aktarılır.",
+      "expected": {
+        "purpose": "partial"
+      }
+    },
+    {
+      "id": "normative-identity",
+      "sector": "Diğer",
+      "text": "Veri sorumlusu Kurgusal Örnek Anonim Şirketi olarak belirtilmelidir.",
+      "expected": {
+        "identity": "partial"
+      }
+    },
+    {
+      "id": "normative-transfer",
+      "sector": "Diğer",
+      "text": "Veriler üçüncü kişilere aktarılmamalıdır.",
+      "expected": {
+        "transfer": "partial"
+      }
+    },
+    {
+      "id": "transfer-progressive-denial",
+      "sector": "Diğer",
+      "text": "Veriler üçüncü kişilere aktarılmamaktadır.",
+      "expected": {
+        "transfer": "found"
+      }
+    },
+    {
+      "id": "transfer-future-denial",
+      "sector": "Diğer",
+      "text": "Veriler üçüncü kişilere aktarılmayacaktır.",
+      "expected": {
+        "transfer": "found"
+      }
+    },
+    {
+      "id": "transfer-present-denial",
+      "sector": "Diğer",
+      "text": "Veriler üçüncü kişilere aktarılmıyor.",
+      "expected": {
+        "transfer": "found"
+      }
+    },
+    {
+      "id": "transfer-uncertain-denial",
+      "sector": "Diğer",
+      "text": "Veriler üçüncü kişilere aktarılmayabilir.",
+      "expected": {
+        "transfer": "partial"
+      }
+    },
+    {
+      "id": "purpose-present-denial",
+      "sector": "Diğer",
+      "text": "Veriler sipariş amacıyla işlenmiyor.",
+      "expected": {
+        "purpose": "missing"
+      }
+    },
+    {
+      "id": "collection-present-denial",
+      "sector": "Diğer",
+      "text": "Veriler elektronik formdan toplanmıyor.",
+      "expected": {
+        "collection": "missing"
+      }
+    },
+    {
+      "id": "purpose-numbered-heading",
+      "sector": "Diğer",
+      "text": "2. İşleme amaçları:\nBordro ve istihdam işlemlerinin yürütülmesi.",
+      "expected": {
+        "purpose": "found"
+      }
+    },
+    {
+      "id": "rights-heading",
+      "sector": "Diğer",
+      "text": "İlgili kişinin hakları\nVerilerinizin işlenip işlenmediğini öğrenme ve bilgi talep etme; verilerin düzeltilmesini ve silinmesini isteme.",
+      "expected": {
+        "rights": "found"
+      }
+    },
+    {
+      "id": "sector-1",
+      "sector": "E-ticaret",
+      "text": "Veri sorumlusu Kurgusal Deneme Anonim Şirketidir. Kişisel veriler sipariş ve teslimat işlemlerinin yürütülmesi amacıyla işlenir. Veriler web sitesi formundan elektronik olarak toplanır. Veriler hizmetin yürütülmesi amacıyla hizmet sağlayıcılara aktarılır. İşlemenin hukuki sebebi sözleşmenin kurulması ve ifasıdır. Kanunun 11. maddesine göre verilerinizin işlenip işlenmediğini öğrenme, bilgi talep etme, düzeltilmesini ve silinmesini isteme haklarınız bulunmaktadır. Başvurularınızı kvkk@example.test adresine iletebilirsiniz. Veriler 3 yıl saklanır, ardından silinir. Bu belge yalnızca kurgusal yazılım testi içindir.",
+      "expected": {
+        "identity": "found",
+        "purpose": "found",
+        "transfer": "found",
+        "collection": "found",
+        "legal": "found",
+        "rights": "found",
+        "contact": "found",
+        "retention": "found"
+      }
+    },
+    {
+      "id": "sector-2",
+      "sector": "Finans",
+      "text": "Veri sorumlusu Kurgusal Deneme Anonim Şirketidir. Kişisel veriler kredi başvurularının değerlendirilmesi ve hesap açılışı amacıyla işlenir. Veriler web sitesi formundan elektronik olarak toplanır. Veriler hizmetin yürütülmesi amacıyla hizmet sağlayıcılara aktarılır. İşlemenin hukuki sebebi sözleşmenin kurulması ve ifasıdır. Kanunun 11. maddesine göre verilerinizin işlenip işlenmediğini öğrenme, bilgi talep etme, düzeltilmesini ve silinmesini isteme haklarınız bulunmaktadır. Başvurularınızı kvkk@example.test adresine iletebilirsiniz. Veriler 3 yıl saklanır, ardından silinir. Bu belge yalnızca kurgusal yazılım testi içindir.",
+      "expected": {
+        "identity": "found",
+        "purpose": "found",
+        "transfer": "found",
+        "collection": "found",
+        "legal": "found",
+        "rights": "found",
+        "contact": "found",
+        "retention": "found"
+      }
+    },
+    {
+      "id": "sector-3",
+      "sector": "Sağlık",
+      "text": "Veri sorumlusu Kurgusal Deneme Anonim Şirketidir. Kişisel veriler muayene ve tedavi hizmetlerinin yürütülmesi amacıyla işlenir. Veriler web sitesi formundan elektronik olarak toplanır. Veriler hizmetin yürütülmesi amacıyla hizmet sağlayıcılara aktarılır. İşlemenin hukuki sebebi sözleşmenin kurulması ve ifasıdır. Kanunun 11. maddesine göre verilerinizin işlenip işlenmediğini öğrenme, bilgi talep etme, düzeltilmesini ve silinmesini isteme haklarınız bulunmaktadır. Başvurularınızı kvkk@example.test adresine iletebilirsiniz. Veriler 3 yıl saklanır, ardından silinir. Bu belge yalnızca kurgusal yazılım testi içindir.",
+      "expected": {
+        "identity": "found",
+        "purpose": "found",
+        "transfer": "found",
+        "collection": "found",
+        "legal": "found",
+        "rights": "found",
+        "contact": "found",
+        "retention": "found"
+      }
+    },
+    {
+      "id": "sector-4",
+      "sector": "Eğitim",
+      "text": "Veri sorumlusu Kurgusal Deneme Anonim Şirketidir. Kişisel veriler öğrenci kayıtlarının oluşturulması ve sınav süreçlerinin yürütülmesi amacıyla işlenir. Veriler web sitesi formundan elektronik olarak toplanır. Veriler hizmetin yürütülmesi amacıyla hizmet sağlayıcılara aktarılır. İşlemenin hukuki sebebi sözleşmenin kurulması ve ifasıdır. Kanunun 11. maddesine göre verilerinizin işlenip işlenmediğini öğrenme, bilgi talep etme, düzeltilmesini ve silinmesini isteme haklarınız bulunmaktadır. Başvurularınızı kvkk@example.test adresine iletebilirsiniz. Veriler 3 yıl saklanır, ardından silinir. Bu belge yalnızca kurgusal yazılım testi içindir.",
+      "expected": {
+        "identity": "found",
+        "purpose": "found",
+        "transfer": "found",
+        "collection": "found",
+        "legal": "found",
+        "rights": "found",
+        "contact": "found",
+        "retention": "found"
+      }
+    },
+    {
+      "id": "sector-5",
+      "sector": "Teknoloji",
+      "text": "Veri sorumlusu Kurgusal Deneme Anonim Şirketidir. Kişisel veriler teknik destek taleplerinin cevaplanması ve hesap güvenliğinin sağlanması amacıyla işlenir. Veriler web sitesi formundan elektronik olarak toplanır. Veriler hizmetin yürütülmesi amacıyla hizmet sağlayıcılara aktarılır. İşlemenin hukuki sebebi sözleşmenin kurulması ve ifasıdır. Kanunun 11. maddesine göre verilerinizin işlenip işlenmediğini öğrenme, bilgi talep etme, düzeltilmesini ve silinmesini isteme haklarınız bulunmaktadır. Başvurularınızı kvkk@example.test adresine iletebilirsiniz. Veriler 3 yıl saklanır, ardından silinir. Bu belge yalnızca kurgusal yazılım testi içindir.",
+      "expected": {
+        "identity": "found",
+        "purpose": "found",
+        "transfer": "found",
+        "collection": "found",
+        "legal": "found",
+        "rights": "found",
+        "contact": "found",
+        "retention": "found"
+      }
+    },
+    {
+      "id": "sector-6",
+      "sector": "Diğer",
+      "text": "Veri sorumlusu Kurgusal Deneme Anonim Şirketidir. Kişisel veriler ziyaretçi güvenliğinin sağlanması amacıyla işlenir. Veriler web sitesi formundan elektronik olarak toplanır. Veriler hizmetin yürütülmesi amacıyla hizmet sağlayıcılara aktarılır. İşlemenin hukuki sebebi sözleşmenin kurulması ve ifasıdır. Kanunun 11. maddesine göre verilerinizin işlenip işlenmediğini öğrenme, bilgi talep etme, düzeltilmesini ve silinmesini isteme haklarınız bulunmaktadır. Başvurularınızı kvkk@example.test adresine iletebilirsiniz. Veriler 3 yıl saklanır, ardından silinir. Bu belge yalnızca kurgusal yazılım testi içindir.",
+      "expected": {
+        "identity": "found",
+        "purpose": "found",
+        "transfer": "found",
+        "collection": "found",
+        "legal": "found",
+        "rights": "found",
+        "contact": "found",
+        "retention": "found"
+      }
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "name": "verilex-assets",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "vendor": "node bin/vendor-assets.mjs",
+    "check": "node --check assets/app.js && node --check assets/document-import.mjs && node --check assets/report-pdf.mjs && node --check assets/pdf-renderer.mjs",
+    "test:pdf": "node tests/pdf_report.mjs",
+    "test:ocr": "node tests/pdf_import.mjs",
+    "test:browser": "node tests/browser_validation.cjs"
+  },
+  "devDependencies": {
+    "@tesseract.js-data/eng": "1.0.0",
+    "@tesseract.js-data/tur": "1.0.0",
+    "axe-core": "4.11.0",
+    "jspdf": "4.2.1",
+    "jspdf-autotable": "5.0.9",
+    "pdfjs-dist": "6.5.438",
+    "tesseract.js": "7.0.0",
+    "@napi-rs/canvas": "0.1.80",
+    "jsdom": "26.1.0",
+    "playwright": "1.65.1"
+  }
+}

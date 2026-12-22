@@ -1,0 +1,4 @@
+<?php $messages=contactMessages(); ?>
+<div class="page-heading"><div><h1>İletişim mesajları</h1><p>Hakkımızda sayfasındaki formdan gelen son 100 mesaj. Bir yıldan eski kayıtlar bakımda silinir.</p></div></div>
+<?php if(!$messages): ?><section class="panel empty"><?= icon('mail') ?><h2>Henüz mesaj yok.</h2><p>Gönderilen mesajlar burada listelenir.</p></section>
+<?php else: ?><section class="panel review-notes"><?php foreach($messages as $m): ?><article><div><strong><?= e($m['topic']??'') ?></strong><small class="muted"><?= e(date('d.m.Y H:i',strtotime((string)($m['created_at']??'now')))) ?></small></div><p class="message-body"><?= nl2br(e($m['message']??'')) ?></p><small><?= e($m['name']??'') ?> · <a class="text-link" href="mailto:<?= e($m['email']??'') ?>"><?= e($m['email']??'') ?></a></small></article><?php endforeach ?></section><?php endif ?>

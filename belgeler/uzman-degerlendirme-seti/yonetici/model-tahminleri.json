@@ -1,0 +1,248 @@
+{
+    "analyzer_version": "baseline-tr-3.0",
+    "analyzer_sha256": "44a8d2152bc674f8b4b83d9c681832c0d3391eb685fd0e65840bf423c55c0dab",
+    "dataset_sha256": "6c4269c9c2abf91c279b0d1c5d94dc40236c75041e39521e8bc2cc95c69965cc",
+    "created_at": "2026-11-17T18:19:40+00:00",
+    "predictions": {
+        "VL-A33C0D278E": {
+            "identity": "found",
+            "purpose": "found",
+            "transfer": "found",
+            "collection": "found",
+            "legal": "found",
+            "rights": "found",
+            "contact": "found",
+            "retention": "found"
+        },
+        "VL-8C4E5A6E20": {
+            "identity": "missing",
+            "purpose": "partial",
+            "transfer": "partial",
+            "collection": "partial",
+            "legal": "partial",
+            "rights": "partial",
+            "contact": "partial",
+            "retention": "partial"
+        },
+        "VL-D54DE392BB": {
+            "identity": "found",
+            "purpose": "found",
+            "transfer": "found",
+            "collection": "found",
+            "legal": "found",
+            "rights": "found",
+            "contact": "found",
+            "retention": "found"
+        },
+        "VL-092B4CF5CC": {
+            "identity": "found",
+            "purpose": "found",
+            "transfer": "found",
+            "collection": "found",
+            "legal": "partial",
+            "rights": "partial",
+            "contact": "missing",
+            "retention": "missing"
+        },
+        "VL-FFD9FB8FFD": {
+            "identity": "found",
+            "purpose": "found",
+            "transfer": "found",
+            "collection": "found",
+            "legal": "found",
+            "rights": "found",
+            "contact": "found",
+            "retention": "found"
+        },
+        "VL-8FE226726F": {
+            "identity": "missing",
+            "purpose": "partial",
+            "transfer": "partial",
+            "collection": "partial",
+            "legal": "partial",
+            "rights": "partial",
+            "contact": "partial",
+            "retention": "partial"
+        },
+        "VL-BAE343190C": {
+            "identity": "found",
+            "purpose": "found",
+            "transfer": "found",
+            "collection": "found",
+            "legal": "found",
+            "rights": "found",
+            "contact": "found",
+            "retention": "found"
+        },
+        "VL-B53786AFE2": {
+            "identity": "found",
+            "purpose": "found",
+            "transfer": "found",
+            "collection": "found",
+            "legal": "partial",
+            "rights": "partial",
+            "contact": "partial",
+            "retention": "missing"
+        },
+        "VL-797C0542D9": {
+            "identity": "found",
+            "purpose": "found",
+            "transfer": "partial",
+            "collection": "found",
+            "legal": "found",
+            "rights": "found",
+            "contact": "found",
+            "retention": "found"
+        },
+        "VL-6D30596666": {
+            "identity": "missing",
+            "purpose": "partial",
+            "transfer": "partial",
+            "collection": "partial",
+            "legal": "partial",
+            "rights": "partial",
+            "contact": "partial",
+            "retention": "partial"
+        },
+        "VL-6CA2598576": {
+            "identity": "found",
+            "purpose": "found",
+            "transfer": "partial",
+            "collection": "found",
+            "legal": "found",
+            "rights": "found",
+            "contact": "found",
+            "retention": "found"
+        },
+        "VL-DFC128661D": {
+            "identity": "found",
+            "purpose": "found",
+            "transfer": "partial",
+            "collection": "found",
+            "legal": "partial",
+            "rights": "partial",
+            "contact": "missing",
+            "retention": "missing"
+        },
+        "VL-CF33674C4D": {
+            "identity": "found",
+            "purpose": "found",
+            "transfer": "found",
+            "collection": "found",
+            "legal": "found",
+            "rights": "found",
+            "contact": "found",
+            "retention": "found"
+        },
+        "VL-6DB5AB3303": {
+            "identity": "missing",
+            "purpose": "partial",
+            "transfer": "partial",
+            "collection": "partial",
+            "legal": "partial",
+            "rights": "partial",
+            "contact": "partial",
+            "retention": "partial"
+        },
+        "VL-151A7DADCF": {
+            "identity": "found",
+            "purpose": "found",
+            "transfer": "found",
+            "collection": "found",
+            "legal": "found",
+            "rights": "found",
+            "contact": "found",
+            "retention": "found"
+        },
+        "VL-F2CA2BAA53": {
+            "identity": "found",
+            "purpose": "found",
+            "transfer": "found",
+            "collection": "found",
+            "legal": "partial",
+            "rights": "partial",
+            "contact": "partial",
+            "retention": "missing"
+        },
+        "VL-0004447330": {
+            "identity": "found",
+            "purpose": "found",
+            "transfer": "partial",
+            "collection": "found",
+            "legal": "found",
+            "rights": "found",
+            "contact": "found",
+            "retention": "found"
+        },
+        "VL-DBA5F25F27": {
+            "identity": "missing",
+            "purpose": "partial",
+            "transfer": "partial",
+            "collection": "partial",
+            "legal": "partial",
+            "rights": "partial",
+            "contact": "partial",
+            "retention": "partial"
+        },
+        "VL-5811D74931": {
+            "identity": "found",
+            "purpose": "found",
+            "transfer": "partial",
+            "collection": "found",
+            "legal": "found",
+            "rights": "found",
+            "contact": "found",
+            "retention": "found"
+        },
+        "VL-C41694B634": {
+            "identity": "found",
+            "purpose": "found",
+            "transfer": "partial",
+            "collection": "found",
+            "legal": "partial",
+            "rights": "partial",
+            "contact": "missing",
+            "retention": "missing"
+        },
+        "VL-DAC27FDBD4": {
+            "identity": "found",
+            "purpose": "found",
+            "transfer": "partial",
+            "collection": "found",
+            "legal": "found",
+            "rights": "found",
+            "contact": "found",
+            "retention": "found"
+        },
+        "VL-4BD5CB5825": {
+            "identity": "missing",
+            "purpose": "partial",
+            "transfer": "partial",
+            "collection": "partial",
+            "legal": "partial",
+            "rights": "partial",
+            "contact": "partial",
+            "retention": "partial"
+        },
+        "VL-DA353795D5": {
+            "identity": "found",
+            "purpose": "found",
+            "transfer": "partial",
+            "collection": "found",
+            "legal": "found",
+            "rights": "found",
+            "contact": "found",
+            "retention": "found"
+        },
+        "VL-12AAAF4BF7": {
+            "identity": "found",
+            "purpose": "partial",
+            "transfer": "partial",
+            "collection": "found",
+            "legal": "partial",
+            "rights": "partial",
+            "contact": "missing",
+            "retention": "missing"
+        }
+    }
+}

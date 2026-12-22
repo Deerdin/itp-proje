@@ -3,6 +3,7 @@
 import sys, json, re, time, http.cookiejar
 from urllib import request, parse, error
 BASE=(sys.argv[1] if len(sys.argv)>1 else 'http://127.0.0.1:8081').rstrip('/')
+if parse.urlparse(BASE).hostname not in ('localhost','127.0.0.1','::1'): raise SystemExit('Only disposable localhost servers are supported.')
 checks=0
 class Client:
  def __init__(self):
@@ -49,7 +50,7 @@ content='Veri sorumlusu Kurgusal Deneme Anonim Şirketidir. Kişisel veriler sip
 data={'action':'analyze','csrf':guest.token(),'title':'Misafir Test Belgesi','sector':'E-ticaret','content':content}
 first=guest.req('/index.php?page=analyze',data)
 check('guest=1' in first[3] and 'Analiziniz hazır' in first[1],'İlk misafir analizi girişsiz rapora gider')
-check(json.loads(guest.req('/api.php?guest=1')[1])['analysis']['version']=='baseline-tr-2.0','Misafir yeni analiz motorunu kullanır')
+check(json.loads(guest.req('/api.php?guest=1')[1])['analysis']['version']=='baseline-tr-3.0','Misafir yeni analiz motorunu kullanır')
 check(stranger.req('/api.php?guest=1')[0]==404,'Başka tarayıcı misafir raporuna erişemez')
 check('attachment' in guest.req('/api.php?guest=1&download=1')[2].get('Content-Disposition',''),'Misafir JSON raporunu indirebilir')
 check('Giriş yaparak devam et' in guest.req('/')[1],'Kullanılan hak ana sayfada gösterilir')
@@ -92,7 +93,11 @@ check(other.req('/index.php?page=report&id='+str(aid))[0]==404,'Başka kullanıc
 rename={'action':'rename','csrf':other.token(),'id':aid,'title':'Unauthorized Rename'}
 check('yetkiniz yok' in other.req('/index.php?page=history',rename)[1],'Sahibi olmayan belgeyi değiştiremez')
 check('Uzman incelemesi' in expert.login('uzman@kvkk.test')[1],'Uzman giriş yapar')
-check(expert.req('/api.php?id='+str(aid))[0]==200,'Uzman başkasının analizini inceleyebilir')
+check(expert.req('/api.php?id='+str(aid))[0]==404,'Uzman özel analizi okuyamaz')
+user.req('/index.php?page=report&id='+str(aid),{'action':'request_review','csrf':user.token(),'id':aid})
+check(expert.req('/api.php?id='+str(aid))[0]==200,'Talep otomatik atanır ve atanan uzmana erişim verir')
+expert.req('/index.php?page=review',{'action':'claim_review','csrf':expert.token(),'id':aid})
+check(expert.req('/api.php?id='+str(aid))[0]==200,'Atanan uzman paylaşılmış analizi inceleyebilir')
 review={'csrf':expert.token(),'action':'review','id':aid,'criterion':'identity','verdict':'sufficient','note':'Kurgusal şirket unvanı metinde açıkça belirtilmiş.'}
 check('Uzman değerlendirmeniz kaydedildi' in expert.req('/index.php?page=review&id='+str(aid),review)[1],'Uzman etiketi kaydedilir')
 check(len(json.loads(user.req('/api.php?id='+str(aid))[1])['reviews'])==1,'Uzman etiketi kullanıcı raporunda görünür')

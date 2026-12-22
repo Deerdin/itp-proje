@@ -1,6 +1,7 @@
 <?php
 declare(strict_types=1);
 $temp=tempnam(sys_get_temp_dir(),'kvkk-test-');putenv('KVKK_TEST_DB='.$temp);
+if(getenv('DB_DRIVER')==='mysql' && !str_starts_with(getenv('DB_NAME')?:'','verilex_test_')) {fwrite(STDERR,"MySQL tests require a disposable verilex_test_* database.\n");exit(1);}
 require __DIR__.'/../app/bootstrap.php';
 $checks=0;
 function check(bool $condition,string $message): void { global $checks;if(!$condition) throw new RuntimeException($message);echo "PASS: $message\n";$checks++; }
@@ -46,7 +47,11 @@ try {
  $id=createAnalysis($owner,$samples[0]);
  check(findAnalysis($id,$owner)!==null,'Sahibi raporu okuyabilir');
  check(findAnalysis($id,$other)===null,'Başka kullanıcı raporu okuyamaz');
- check(findAnalysis($id,$expert)!==null,'Uzman incelemek için raporu okuyabilir');
+ check(findAnalysis($id,$expert)===null,'Uzman özel raporu okuyamaz');
+ requestReview($owner,$id,true);
+ check(findAnalysis($id,$expert)!==null,'Talep otomatik atanınca yalnız atanan uzman erişebilir');
+ claimReview($expert,$id);
+ check(findAnalysis($id,$expert)!==null,'Atanan uzman izinli raporu okuyabilir');
  check(count(findAnalysis($id,$owner)['result']['criteria'])===8,'Sekiz kriter kalıcı saklanır');
  try { createAnalysis($owner,['title'=>'x','content'=>'short','sector'=>'Diğer']);check(false,'Geçersiz girdi'); } catch(DomainException $e) {check(true,'Kısa girdi sunucuda reddedilir');}
  try { saveReview($other,$id,['criterion'=>'identity','verdict'=>'sufficient','note'=>'Test gerekçesi.']);check(false,'Yetkisiz etiket'); } catch(DomainException $e) {check(true,'Standart kullanıcı etiket ekleyemez');}
@@ -54,6 +59,13 @@ try {
  saveReview($expert,$id,['criterion'=>'identity','verdict'=>'uncertain','note'=>'Kimliğin kapsamı ek inceleme gerektiriyor.']);
  check((int)query('SELECT COUNT(*) FROM reviews')->fetchColumn()===1,'Aynı uzmanın etiketi çoğalmaz, güncellenir');
  check(query('SELECT verdict FROM reviews')->fetchColumn()==='uncertain','Etiket değişikliği kalıcı saklanır');
+ check((int)query('SELECT COUNT(*) FROM review_history')->fetchColumn()===2,'Değerlendirme değişiklik geçmişi korunur');
+ query('INSERT INTO reviews(analysis_id,expert_id,criterion,verdict,note,updated_at) VALUES(?,?,?,?,?,?)',[$id,$expert['id'],'legal','uncertain','Güncelleme öncesinden kalmış bir uzman notu.',date('c')]);
+ saveReview($expert,$id,['criterion'=>'legal','verdict'=>'insufficient','note'=>'Güncellemeden sonra eklenen yeni uzman notu.']);
+ check((int)query("SELECT COUNT(*) FROM review_history WHERE criterion='legal'")->fetchColumn()===2,'Eski uzman kararının ilk değişikliğinde önceki not da korunur');
+ requestReview($owner,$id,false);
+ check(findAnalysis($id,$expert)===null,'İzin kaldırılınca uzman erişimi kapanır');
+ try {saveReview($expert,$id,['criterion'=>'identity','verdict'=>'sufficient','note'=>'İzin kalktıktan sonra yazma denemesi.']);check(false,'İptal sonrası yazma');}catch(DomainException $e){check(true,'İptal sonrası uzman yazamaz');}
  check(e('<script>alert(1)</script>')==='&lt;script&gt;alert(1)&lt;/script&gt;','HTML çıktısı kaçışlanır');
  $_SESSION=['csrf'=>'known'];
  try {verifyCsrf('wrong');check(false,'CSRF');}catch(DomainException $e){check(true,'Yanlış CSRF belirteci reddedilir');}

@@ -1,0 +1,8 @@
+{
+    "status": "awaiting_independent_human_labels",
+    "cases": 24,
+    "criteria_per_case": 8,
+    "human_annotations_received": 0,
+    "model_accuracy": null,
+    "inter_reviewer_kappa": null
+}

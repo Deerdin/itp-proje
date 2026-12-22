@@ -1,0 +1,114 @@
+name: PHP checks
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        php: ['8.2', '8.3', '8.4']
+    services:
+      mysql:
+        image: mysql:8.0
+        env:
+          MYSQL_ROOT_PASSWORD: test-only-password
+        ports: ['3306:3306']
+        options: >-
+          --health-cmd="mysqladmin ping -h localhost -ptest-only-password"
+          --health-interval=10s --health-timeout=5s --health-retries=10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: ${{ matrix.php }}
+          extensions: mbstring, pdo_sqlite, pdo_mysql, zip, dom
+          coverage: none
+      - name: Syntax and SQLite regression tests
+        run: |
+          find . -name '*.php' -not -path './storage/*' -print0 | xargs -0 -n1 php -l
+          php tests/run.php
+          php tests/security.php
+          php tests/review_dispatch.php
+          php tests/analyzer_regression.php
+          php tests/import.php
+          php tests/versions.php
+          php tests/migrations.php
+          php tests/expert_evaluation.php
+          php bin/evaluate.php tests/fixtures/benchmark-synthetic.json "$RUNNER_TEMP/benchmark.json"
+      - name: HTTP flows with a disposable SQLite database
+        run: |
+          export KVKK_TEST_DB="$RUNNER_TEMP/http.sqlite"
+          DEMO_PASSWORD='KvkkDemo!2026' php bin/setup.php --demo
+          MAIL_ENABLED=1 MAIL_FROM=sender@example.test MAIL_TEST_OUTBOX="$RUNNER_TEMP/outbox.jsonl" php -S 127.0.0.1:8091 router.php > "$RUNNER_TEMP/http.log" 2>&1 &
+          server_pid=$!
+          trap 'kill "$server_pid"' EXIT
+          for i in $(seq 1 30); do curl -fsS http://127.0.0.1:8091/ > /dev/null && break || sleep 1; done
+          python3 tests/http_smoke.py http://127.0.0.1:8091
+          python3 tests/account_http.py http://127.0.0.1:8091 "$RUNNER_TEMP/outbox.jsonl"
+          python3 tests/documents_http.py http://127.0.0.1:8091
+      - name: Upgrade an existing installation
+        run: |
+          export KVKK_TEST_DB="$RUNNER_TEMP/legacy.sqlite"
+          DEMO_PASSWORD='KvkkDemo!2026' php bin/setup.php --demo
+          php -r 'require "app/bootstrap.php";foreach(["review_notifications","review_dispatch_lock","document_versions","document_series","account_security","account_tokens","review_requests","review_history","audit_events","schema_migrations"] as $table)db()->exec("DROP TABLE $table");'
+          php -S 127.0.0.1:8093 router.php > "$RUNNER_TEMP/upgrade.log" 2>&1 &
+          server_pid=$!
+          trap 'kill "$server_pid"' EXIT
+          for i in $(seq 1 30); do status=$(curl -s -o /dev/null -w '%{http_code}' http://127.0.0.1:8093/ || true); [ "$status" = 503 ] && break || sleep 1; done
+          python3 tests/upgrade_http.py http://127.0.0.1:8093
+      - name: MySQL migrations and security tests
+        env:
+          DB_DRIVER: mysql
+          DB_HOST: 127.0.0.1
+          DB_NAME: verilex_test_unit
+          DB_USER: root
+          DB_PASSWORD: test-only-password
+        run: |
+          php -r '$p=new PDO("mysql:host=127.0.0.1",getenv("DB_USER"),getenv("DB_PASSWORD"));foreach(["verilex_test_unit","verilex_test_security","verilex_test_http","verilex_test_versions","verilex_test_migrations","verilex_test_dispatch"] as $name)$p->exec("CREATE DATABASE $name CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci");'
+          php tests/run.php
+          DB_NAME=verilex_test_security php tests/security.php
+          DB_NAME=verilex_test_versions php tests/versions.php
+          DB_NAME=verilex_test_migrations php tests/migrations.php
+          DB_NAME=verilex_test_dispatch php tests/review_dispatch.php
+      - name: MySQL HTTP flows
+        env:
+          DB_DRIVER: mysql
+          DB_HOST: 127.0.0.1
+          DB_NAME: verilex_test_http
+          DB_USER: root
+          DB_PASSWORD: test-only-password
+          KVKK_TEST_DB: /tmp/verilex-ci-test-marker
+        run: |
+          DEMO_PASSWORD='KvkkDemo!2026' php bin/setup.php --demo
+          MAIL_ENABLED=1 MAIL_FROM=sender@example.test MAIL_TEST_OUTBOX="$RUNNER_TEMP/mysql-outbox.jsonl" php -S 127.0.0.1:8092 router.php > "$RUNNER_TEMP/mysql-http.log" 2>&1 &
+          server_pid=$!
+          trap 'kill "$server_pid"' EXIT
+          for i in $(seq 1 30); do curl -fsS http://127.0.0.1:8092/ > /dev/null && break || sleep 1; done
+          python3 tests/http_smoke.py http://127.0.0.1:8092
+          python3 tests/account_http.py http://127.0.0.1:8092 "$RUNNER_TEMP/mysql-outbox.jsonl"
+          python3 tests/documents_http.py http://127.0.0.1:8092
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+          cache: npm
+      - name: Offline PDF and OCR regression
+        run: |
+          npm ci --ignore-scripts --no-audit --no-fund
+          npm run check
+          npm run test:pdf
+          npm run test:ocr
+      - name: Real browser document and download flows
+        run: |
+          npx playwright install --with-deps chromium
+          export KVKK_TEST_DB="$RUNNER_TEMP/browser.sqlite"
+          DEMO_PASSWORD='KvkkDemo!2026' php bin/setup.php --demo
+          node tests/browser_fixtures.mjs "$RUNNER_TEMP/browser-fixtures"
+          php -S 127.0.0.1:8094 router.php > "$RUNNER_TEMP/browser-http.log" 2>&1 &
+          server_pid=$!
+          trap 'kill "$server_pid"' EXIT
+          for i in $(seq 1 30); do curl -fsS http://127.0.0.1:8094/ > /dev/null && break || sleep 1; done
+          VERILEX_BROWSER_BASE=http://127.0.0.1:8094 VERILEX_BROWSER_FIXTURES="$RUNNER_TEMP/browser-fixtures" VERILEX_BROWSER_OUTPUT="$RUNNER_TEMP/browser-results" npm run test:browser

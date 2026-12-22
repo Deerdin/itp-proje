@@ -1,0 +1,301 @@
+[
+  {
+    "id": "identity-company",
+    "text": "Veri sorumlusu Örnek Anonim Şirketidir.",
+    "criterion": "identity",
+    "expected": "found"
+  },
+  {
+    "id": "identity-denial",
+    "text": "Veri sorumlusu Örnek Anonim Şirketi değildir.",
+    "criterion": "identity",
+    "expected": "missing"
+  },
+  {
+    "id": "identity-undisclosed",
+    "text": "Veri sorumlusunun kimliği belirtilmemiştir.",
+    "criterion": "identity",
+    "expected": "missing"
+  },
+  {
+    "id": "identity-generic",
+    "text": "Veri sorumlusu başvuru yapmalıdır.",
+    "criterion": "identity",
+    "expected": "partial"
+  },
+  {
+    "id": "purpose-specific",
+    "text": "Kişisel veriler sipariş amacıyla işlenir.",
+    "criterion": "purpose",
+    "expected": "found"
+  },
+  {
+    "id": "purpose-denial",
+    "text": "Kişisel veriler sipariş amacıyla işlenmez.",
+    "criterion": "purpose",
+    "expected": "missing"
+  },
+  {
+    "id": "purpose-denial-progressive",
+    "text": "Kişisel veriler faturalama amacıyla işlenmemektedir.",
+    "criterion": "purpose",
+    "expected": "missing"
+  },
+  {
+    "id": "purpose-vague",
+    "text": "Her türlü amaç için veriler işlenir.",
+    "criterion": "purpose",
+    "expected": "partial"
+  },
+  {
+    "id": "transfer-specific",
+    "text": "Veriler teslimat amacıyla kargo şirketlerine aktarılır.",
+    "criterion": "transfer",
+    "expected": "found"
+  },
+  {
+    "id": "transfer-denied",
+    "text": "Kişisel veriler üçüncü kişilere aktarılmaz.",
+    "criterion": "transfer",
+    "expected": "found"
+  },
+  {
+    "id": "transfer-unrelated-uppercase",
+    "text": "Veriler iş ortaklarına aktarılır. Sipariş amacıyla bilgi işlenir.",
+    "criterion": "transfer",
+    "expected": "partial"
+  },
+  {
+    "id": "transfer-unrelated-lowercase",
+    "text": "Veriler iş ortaklarına aktarılır. sipariş amacıyla bilgi işlenir.",
+    "criterion": "transfer",
+    "expected": "partial"
+  },
+  {
+    "id": "transfer-contradiction",
+    "text": "Kişisel veriler aktarılmaz. Kişisel veriler teslimat amacıyla kargo şirketlerine aktarılır.",
+    "criterion": "transfer",
+    "expected": "partial",
+    "issues": true
+  },
+  {
+    "id": "identity-contradiction",
+    "text": "Veri sorumlusu Örnek Anonim Şirketidir. Veri sorumlusu Örnek Anonim Şirketi değildir.",
+    "criterion": "identity",
+    "expected": "partial",
+    "issues": true
+  },
+  {
+    "id": "collection-mobile",
+    "text": "Bilgiler mobil uygulama üzerinden toplanmaktadır.",
+    "criterion": "collection",
+    "expected": "found"
+  },
+  {
+    "id": "collection-denied",
+    "text": "Bilgiler mobil uygulama üzerinden toplanmamaktadır.",
+    "criterion": "collection",
+    "expected": "missing"
+  },
+  {
+    "id": "collection-form-substring",
+    "text": "Platform üzerinden veriler toplanır.",
+    "criterion": "collection",
+    "expected": "partial"
+  },
+  {
+    "id": "legal-specific",
+    "text": "Hukuki sebep sözleşmenin kurulması ve ifasıdır.",
+    "criterion": "legal",
+    "expected": "found"
+  },
+  {
+    "id": "legal-ordinal",
+    "text": "Kanunun 5. maddesi kapsamında hukuki sebep sözleşmenin kurulması ve ifasıdır.",
+    "criterion": "legal",
+    "expected": "found",
+    "sentences": 1
+  },
+  {
+    "id": "legal-generic",
+    "text": "İşlemenin hukuki sebebi sözleşmedir.",
+    "criterion": "legal",
+    "expected": "partial"
+  },
+  {
+    "id": "legal-denied",
+    "text": "Hukuki sebep sözleşmenin ifası değildir.",
+    "criterion": "legal",
+    "expected": "missing"
+  },
+  {
+    "id": "rights-specific",
+    "text": "Kanunun 11. maddesi gereği işlenip işlenmediğini öğrenme, bilgi talep etme, silinmesini ve düzeltilmesini isteme haklarınız vardır.",
+    "criterion": "rights",
+    "expected": "found",
+    "sentences": 1
+  },
+  {
+    "id": "rights-denied",
+    "text": "Haklarınız kapsamında bilgi talep edemezsiniz ve düzeltilmesini isteyemezsiniz.",
+    "criterion": "rights",
+    "expected": "missing"
+  },
+  {
+    "id": "contact-address",
+    "text": "Başvurularınızı kvkk@example.test adresine iletin.",
+    "criterion": "contact",
+    "expected": "found"
+  },
+  {
+    "id": "retention-specific",
+    "text": "Veriler 3 yıl saklanır ve sonra silinir.",
+    "criterion": "retention",
+    "expected": "found"
+  },
+  {
+    "id": "retention-indefinite",
+    "text": "Veriler süresiz saklanır.",
+    "criterion": "retention",
+    "expected": "partial"
+  },
+  {
+    "id": "abbreviation",
+    "text": "Veri sorumlusu Örnek A.Ş. şirketidir. Başvurular yazılıdır.",
+    "criterion": "identity",
+    "expected": "found",
+    "sentences": 2
+  },
+  {
+    "id": "identity-person",
+    "text": "Veri sorumlusu Mehmet Yılmaz'dır.",
+    "criterion": "identity",
+    "expected": "found"
+  },
+  {
+    "id": "identity-person-label",
+    "text": "Veri sorumlusu: Ayşe Demir.",
+    "criterion": "identity",
+    "expected": "found"
+  },
+  {
+    "id": "identity-person-denial",
+    "text": "Veri sorumlusu Mehmet Yılmaz değildir.",
+    "criterion": "identity",
+    "expected": "missing"
+  },
+  {
+    "id": "identity-no-person",
+    "text": "Veri sorumlusu Başvuru Yapmalıdır.",
+    "criterion": "identity",
+    "expected": "partial"
+  },
+  {
+    "id": "purpose-heading",
+    "text": "İşleme amaçları\nSiparişlerin hazırlanması, teslimatı ve fatura düzenlenmesi.",
+    "criterion": "purpose",
+    "expected": "found"
+  },
+  {
+    "id": "identity-heading",
+    "text": "Veri sorumlusunun kimliği\nKurgusal Örnek Anonim Şirketi.",
+    "criterion": "identity",
+    "expected": "found"
+  },
+  {
+    "id": "collection-heading",
+    "text": "Toplama yöntemleri\nWeb sitesi formu üzerinden elektronik ortamda.",
+    "criterion": "collection",
+    "expected": "found"
+  },
+  {
+    "id": "transfer-heading",
+    "text": "Aktarım ve alıcı grupları\nKargo şirketlerine teslimat amacıyla.",
+    "criterion": "transfer",
+    "expected": "found"
+  },
+  {
+    "id": "legal-heading",
+    "text": "Hukuki sebepler\nSözleşmenin kurulması ve ifası.",
+    "criterion": "legal",
+    "expected": "found"
+  },
+  {
+    "id": "contact-heading",
+    "text": "Başvuru kanalları\nkvkk@example.test",
+    "criterion": "contact",
+    "expected": "found"
+  },
+  {
+    "id": "retention-heading",
+    "text": "Saklama süresi\n3 yıl, ardından imha.",
+    "criterion": "retention",
+    "expected": "found"
+  },
+  {
+    "id": "purpose-section-boundary",
+    "text": "İşleme amaçları\nHizmetleri geliştirmek.\nAktarım ve alıcı grupları\nSiparişlerin teslimatı için kargo şirketlerine aktarılır.",
+    "criterion": "purpose",
+    "expected": "partial"
+  },
+  {
+    "id": "normative-identity",
+    "text": "Veri sorumlusu Kurgusal Örnek Anonim Şirketi olarak belirtilmelidir.",
+    "criterion": "identity",
+    "expected": "partial"
+  },
+  {
+    "id": "normative-transfer",
+    "text": "Veriler üçüncü kişilere aktarılmamalıdır.",
+    "criterion": "transfer",
+    "expected": "partial"
+  },
+  {
+    "id": "transfer-progressive-denial",
+    "text": "Veriler üçüncü kişilere aktarılmamaktadır.",
+    "criterion": "transfer",
+    "expected": "found"
+  },
+  {
+    "id": "transfer-future-denial",
+    "text": "Veriler üçüncü kişilere aktarılmayacaktır.",
+    "criterion": "transfer",
+    "expected": "found"
+  },
+  {
+    "id": "transfer-present-denial",
+    "text": "Veriler üçüncü kişilere aktarılmıyor.",
+    "criterion": "transfer",
+    "expected": "found"
+  },
+  {
+    "id": "transfer-uncertain-denial",
+    "text": "Veriler üçüncü kişilere aktarılmayabilir.",
+    "criterion": "transfer",
+    "expected": "partial"
+  },
+  {
+    "id": "purpose-present-denial",
+    "text": "Veriler sipariş amacıyla işlenmiyor.",
+    "criterion": "purpose",
+    "expected": "missing"
+  },
+  {
+    "id": "collection-present-denial",
+    "text": "Veriler elektronik formdan toplanmıyor.",
+    "criterion": "collection",
+    "expected": "missing"
+  },
+  {
+    "id": "purpose-numbered-heading",
+    "text": "2. İşleme amaçları:\nBordro ve istihdam işlemlerinin yürütülmesi.",
+    "criterion": "purpose",
+    "expected": "found"
+  },
+  {
+    "id": "rights-heading",
+    "text": "İlgili kişinin hakları\nVerilerinizin işlenip işlenmediğini öğrenme ve bilgi talep etme; verilerin düzeltilmesini ve silinmesini isteme.",
+    "criterion": "rights",
+    "expected": "found"
+  }
+]
