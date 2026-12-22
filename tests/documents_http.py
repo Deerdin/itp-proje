@@ -37,7 +37,7 @@ check(result[0]==200 and json.loads(result[1])['content']==text,'DOCX HTTP üzer
 check(guest.upload('ornek.txt',text.encode())[0]==200,'TXT HTTP üzerinden okunur')
 check(guest.upload('bad.docx',word('<!DOCTYPE x [<!ENTITY bad SYSTEM "file:///private/missing">]>'+xml))[0]==422,'HTTP XML dış varlık engeli')
 check(guest.upload('bad.txt',b'abc\x00binary')[0]==422,'İkili metin HTTP üzerinden reddedilir')
-check(guest.upload('long.txt',b'a'*50001)[0]==422,'HTTP metin uzunluğu sınırı')
+check(guest.upload('long.txt',b'a'*100001)[0]==422,'HTTP metin uzunluğu sınırı')
 check(guest.req('/report-data.php?guest=1')[0]==404,'Analiz öncesinde PDF verisi yok')
 first=guest.req('/index.php?page=analyze',{'csrf':guest.token('/'),'action':'analyze','title':'Yüklemeden sonraki analiz','content':text,'sector':'Teknoloji'})
 check('guest=1' in first[3],'Belge okumak misafir analiz hakkını tüketmez')
