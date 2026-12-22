@@ -142,4 +142,6 @@ $titles['analyze']=$u?'Genel bakış':'Metin analizi';
 if(in_array($page,['auth','report','history','review','account','users','logs','messages','research','forbidden','missing'],true)) header('X-Robots-Tag: noindex, nofollow');
 $title=$titles[$page]??'VeriLex';
 if($page==='auth' && in_array($_GET['mode']??'',['reset','verify'],true)) header('Referrer-Policy: no-referrer');
+ob_start();
 require ROOT.'/app/layout.php';
+ob_end_flush();
